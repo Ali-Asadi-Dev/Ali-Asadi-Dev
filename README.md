@@ -10,7 +10,13 @@ I build native iOS apps and tools for the engineers who ship them. At **Hafhasht
 
 A screen can match 98% of a design and still be missing a label. I built a tool that compares a Figma frame with an iOS Simulator screenshot, identifies missing text and groups elements that moved together. The same check runs in a terminal, in CI or through an MCP client.
 
-[See the example report](https://github.com/Ali-Asadi-Dev/DesignParity/blob/example-output/report.md) · [How text matching works](https://github.com/Ali-Asadi-Dev/DesignParity/blob/main/Sources/ParityCore/TextDiff.swift)
+[Release 0.1.0](https://github.com/Ali-Asadi-Dev/DesignParity/releases/tag/v0.1.0) · [See the example report](https://github.com/Ali-Asadi-Dev/DesignParity/blob/example-output/report.md) · [How text matching works](https://github.com/Ali-Asadi-Dev/DesignParity/blob/main/Sources/ParityCore/TextDiff.swift)
+
+### [TransferKit](https://github.com/Ali-Asadi-Dev/TransferKit) · Swift 6, actors, Swift Testing
+
+A bank records a payment, but the phone never gets a receipt. Should the app retry? This runnable sample keeps the original request key, checks the bank’s ledger and handles a second tap while the first call is still in flight.
+
+[Run the demo](https://github.com/Ali-Asadi-Dev/TransferKit#run-the-lost-response-scenario) · [Read the concurrency test](https://github.com/Ali-Asadi-Dev/TransferKit/blob/main/Tests/TransferKitTests/TransferTests.swift)
 
 ### Tamdid · [iOS / SwiftUI](https://github.com/Ali-Asadi-Dev/tamdid-IOS) · [Android / Jetpack Compose](https://github.com/Ali-Asadi-Dev/tamdid-android)
 
